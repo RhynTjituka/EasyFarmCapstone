@@ -172,9 +172,18 @@ form button:hover {
 footer {
     text-align: center;
     padding: 20px 16px;
-    background: var(--brown);
+    background: var(--green-dark);
     color: white;
     font-size: 0.9rem;
+    border-top: 6px solid var(--hay);
+}
+
+footer a {
+    color: var(--hay);
+}
+
+footer a:hover {
+    color: white;
 }
 
 /* ---------- Wider screens (tablet and desktop) ---------- */
