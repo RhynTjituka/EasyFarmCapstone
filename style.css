@@ -68,6 +68,15 @@ nav a:focus {
     color: var(--text);
 }
 
+.logo {
+    display: block;
+    margin: 0 auto 12px;
+    width: 128px;
+    height: 128px;
+    object-fit: contain;
+    border-radius: 24px;
+}
+
 /* ---------- Sections ---------- */
 main {
     padding: 0 16px;

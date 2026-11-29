@@ -6,11 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EasyFarm | Livestock records and missing-animal posters</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png">
 </head>
 
 <body>
 
     <header>
+        <img src="logo.png" alt="EasyFarm logo" class="logo">
         <h1>EasyFarm</h1>
         <p>Know every animal. Find the ones that go missing.</p>
         <p class="byline">An Android app by Rhyn Tjituka | Capstone project</p>
@@ -37,39 +39,46 @@
         <section id="how">
             <h2>How it works</h2>
             <ol>
-                <li><strong>Capture.</strong> Photograph each animal once and record its ear tag. The app builds the
-                    herd database.</li>
-                <li><strong>Roll call.</strong> Scan the animals you see. The app compares them with the herd list and
+                <li><strong>Capture.</strong> Add each animal with one photo and its ear tag. The app can read the tag
+                    from the photo, or the farmer can type it. The app builds the herd database.</li>
+                <li><strong>Roll call.</strong> Record the animals you see. The app compares them with the herd list and
                     shows who is missing.</li>
                 <li><strong>Poster.</strong> For a missing animal, the app builds a MISSING poster around its photo,
                     adds the farmer's details, and shares it to WhatsApp.</li>
+                <li><strong>Care reminders.</strong> Set vaccination, feeding or lick reminders and get a daily
+                    notification when something is due.</li>
             </ol>
         </section>
 
         <section id="photo">
             <h2>The photo check</h2>
-            <p>A poster is only useful if the photo is. Like apps that verify an ID, EasyFarm will not accept a photo
-                that is too dark, too bright, blurred, flat, or with the animal cut off. It tells the farmer what to fix
-                and lets them retake it.</p>
-            <p class="note">Status: the rules are written and tested. The camera screen that uses them is still to come.
-            </p>
+            <p>A poster is only useful if the photo is. Like apps that verify an ID, EasyFarm checks every photo
+                before it saves it. It rejects photos that are too small, blurred, too dark or too bright, tells the
+                farmer what to fix, and lets them choose another.</p>
+            <p class="note">Status: working in the app. The limits are first guesses and will be tuned with real
+                photos of livestock.</p>
         </section>
 
         <section id="build">
             <h2>Build log</h2>
             <h3>Done so far</h3>
             <ul>
-                <li>Android project set up with Kotlin and Jetpack Compose</li>
-                <li>Rules written as plain Kotlin and checked with unit tests: ear tag cleaning, status changes, roll
-                    call, care dates and herd overview</li>
+                <li>Android project in Kotlin and Jetpack Compose, with screens and navigation</li>
+                <li>Room database for the herd, with a migration, and saved settings</li>
+                <li>Photo from the camera or the gallery, with the photo check</li>
+                <li>Ear tag reading from photos with on-device text recognition</li>
+                <li>Roll call and the MISSING poster shared to WhatsApp</li>
+                <li>Today's temperature from a public weather service</li>
+                <li>Daily care reminders with notifications</li>
+                <li>Rules written as plain Kotlin and checked with unit tests (47 passing)</li>
                 <li>This website, published on GitHub Pages</li>
             </ul>
             <h3>Next</h3>
             <ul>
-                <li>Room database for the herd</li>
-                <li>The screens and navigation</li>
-                <li>Camera capture and the photo check</li>
-                <li>The missing-animal poster</li>
+                <li>UI tests and a release build check</li>
+                <li>Testing with real livestock photos and tuning the photo limits</li>
+                <li>Care reminders for a group of animals at once</li>
+                <li>A roll call that runs over several days, for herds that come home over time</li>
             </ul>
             <p>Website source code: <a href="https://github.com/RhynTjituka/EasyFarmCapstone">EasyFarmCapstone on
                     GitHub</a>. The Android app source is available on request.</p>
