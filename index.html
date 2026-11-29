@@ -17,18 +17,17 @@
         <p>Know every animal. Find the ones that go missing.</p>
         <p class="byline">An Android app by Rhyn Tjituka | Capstone project</p>
         <nav>
-            <a href="#why">Why</a>
-            <a href="#how">How it works</a>
-            <a href="#photo">Photo check</a>
-            <a href="#build">Build log</a>
-            <a href="#about">About</a>
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="how-it-works.html">How it works</a>
+            <a href="build-log.html">Build log</a>
+            <a href="about.html">About</a>
             <a href="contact.html">Contact</a>
         </nav>
     </header>
 
     <main>
 
-        <section id="why">
+        <section>
             <h2>Why I'm building this</h2>
             <p>Farmers lose livestock, and when an animal goes missing it is hard to describe it well enough for anyone
                 to recognise it. My family back home faces this, and it is why I am building EasyFarm.</p>
@@ -36,61 +35,17 @@
                 animal is never just a description. It is a picture.</p>
         </section>
 
-        <section id="how">
-            <h2>How it works</h2>
-            <ol>
-                <li><strong>Capture.</strong> Add each animal with one photo and its ear tag. The app can read the tag
-                    from the photo, or the farmer can type it. The app builds the herd database.</li>
-                <li><strong>Roll call.</strong> Record the animals you see. The app compares them with the herd list and
-                    shows who is missing.</li>
-                <li><strong>Poster.</strong> For a missing animal, the app builds a MISSING poster around its photo,
-                    adds the farmer's details, and shares it to WhatsApp.</li>
-                <li><strong>Care reminders.</strong> Set vaccination, feeding or lick reminders and get a daily
-                    notification when something is due.</li>
-            </ol>
-        </section>
-
-        <section id="photo">
-            <h2>The photo check</h2>
-            <p>A poster is only useful if the photo is. Like apps that verify an ID, EasyFarm checks every photo
-                before it saves it. It rejects photos that are too small, blurred, too dark or too bright, tells the
-                farmer what to fix, and lets them choose another.</p>
-            <p class="note">Status: working in the app. The limits are first guesses and will be tuned with real
-                photos of livestock.</p>
-        </section>
-
-        <section id="build">
-            <h2>Build log</h2>
-            <h3>Done so far</h3>
+        <section>
+            <h2>What the app does</h2>
             <ul>
-                <li>Android project in Kotlin and Jetpack Compose, with screens and navigation</li>
-                <li>Room database for the herd, with a migration, and saved settings</li>
-                <li>Photo from the camera or the gallery, with the photo check</li>
-                <li>Ear tag reading from photos with on-device text recognition</li>
-                <li>Roll call and the MISSING poster shared to WhatsApp</li>
-                <li>Today's temperature from a public weather service</li>
-                <li>Daily care reminders with notifications</li>
-                <li>Rules written as plain Kotlin and checked with unit tests (47 passing)</li>
-                <li>This website, published on GitHub Pages</li>
+                <li>Saves a photo and an ear tag for every animal in the herd</li>
+                <li>Helps you find who is missing at roll call</li>
+                <li>Builds a MISSING poster and shares it to WhatsApp</li>
+                <li>Reminds you of vaccinations, feeding and lick</li>
             </ul>
-            <h3>Next</h3>
-            <ul>
-                <li>UI tests and a release build check</li>
-                <li>Testing with real livestock photos and tuning the photo limits</li>
-                <li>Care reminders for a group of animals at once</li>
-                <li>A roll call that runs over several days, for herds that come home over time</li>
-            </ul>
-            <p>Website source code: <a href="https://github.com/RhynTjituka/EasyFarmCapstone">EasyFarmCapstone on
-                    GitHub</a>. The Android app source is available on request.</p>
-        </section>
-
-        <section id="about">
-            <h2>About me</h2>
-            <p>I'm Rhyn Tjituka, a Mobile and Web Development student at Sundance College in Alberta. I'm also the
-                founder of <a href="https://omundumagazine.com">Omundu Magazine</a>, a cultural publication rooted in
-                Ovaherero heritage.</p>
-            <p>EasyFarm is my capstone project. It brings together what I'm learning in my program and a problem I know
-                from home.</p>
+            <p>See the steps on the <a href="how-it-works.html">How it works</a> page, or follow progress in the
+                <a href="build-log.html">Build log</a>.
+            </p>
         </section>
 
     </main>
@@ -99,7 +54,6 @@
         <p>&copy; 2026 Rhyn Tjituka | EasyFarm capstone project | All rights reserved</p>
     </footer>
 
-    <script src="script.js"></script>
 </body>
 
 </html>

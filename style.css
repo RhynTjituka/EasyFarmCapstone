@@ -68,6 +68,12 @@ nav a:focus {
     color: var(--text);
 }
 
+nav a[aria-current="page"] {
+    background: var(--hay);
+    border-color: var(--hay);
+    color: var(--text);
+}
+
 .logo {
     display: block;
     margin: 0 auto 12px;
